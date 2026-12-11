@@ -41,11 +41,11 @@ export function ContactForm({ initialInterest = 'Not sure yet' }: { initialInter
   return (
     <form className="cf" onSubmit={submit} noValidate={false}>
       <div className="cf__row">
-        <label><span className="cf__lbl">Your name{waitlist && <> <span className="cf__opt">optional</span></>}</span><input name="name" required={!waitlist} maxLength={120} autoComplete="name" /></label>
+        <label><span className="cf__lbl">Your name</span><input name="name" required={!waitlist} maxLength={120} autoComplete="name" placeholder={waitlist ? 'Optional' : undefined} /></label>
         <label><span className="cf__lbl">Work email</span><input name="email" type="email" required maxLength={200} autoComplete="email" placeholder="name@company.com" /></label>
       </div>
       <div className="cf__row">
-        <label><span className="cf__lbl">Company{waitlist && <> <span className="cf__opt">optional</span></>}</span><input name="company" required={!waitlist} maxLength={160} autoComplete="organization" /></label>
+        <label><span className="cf__lbl">Company</span><input name="company" required={!waitlist} maxLength={160} autoComplete="organization" placeholder={waitlist ? 'Optional' : undefined} /></label>
         <label><span className="cf__lbl">Role <span className="cf__opt">optional</span></span><input name="role" maxLength={120} autoComplete="organization-title" placeholder="CISO, platform lead, founder…" /></label>
       </div>
       <div className="cf__row">
